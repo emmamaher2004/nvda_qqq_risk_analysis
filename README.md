@@ -1,0 +1,1 @@
+# nvda_qqq_risk_analysis
